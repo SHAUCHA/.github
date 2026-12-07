@@ -1,12 +1,24 @@
-## Hi there 👋
+## ООО «Шауча»
 
-<!--
+Компания из Томска, которой принадлежат бренды спортивного и функционального питания. Здесь лежат сайты, маркетинговые материалы и рабочие проекты наших брендов.
 
-**Here are some ideas to get you started:**
+### RUNGEL
 
-🙋‍♀️ A short introduction - what is your organization all about?
-🌈 Contribution guidelines - how can the community get involved?
-👩‍💻 Useful resources - where can the community find your docs? Is there anything else the community should know?
-🍿 Fun facts - what does your team eat for breakfast?
-🧙 Remember, you can do mighty things with the power of [Markdown](https://docs.github.com/github/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax)
--->
+Энергетические гели на соках прямого отжима и сибирских экстрактах. Производим в Томске. Слоган бренда — «Помогаем побеждать».
+
+- Сайт и магазин: [rungel.ru](https://rungel.ru)
+- Telegram-канал «Счастье бегуна»: [@rungel_sport](https://t.me/rungel_sport)
+
+Публичные материалы:
+
+- [Стратегия «AG1 → RUNGEL»](https://shaucha.github.io/ag1-marketing/): как вырасти на адвокатах бренда, на опыте AG1
+- [Разбор RUNGEL PRO SPORT и программы амбассадоров](https://shaucha.github.io/rungel-marketing/)
+- [От видео-отзывов к рекламной стратегии](https://shaucha.github.io/rungel-ideas/)
+
+### Другие бренды
+
+Появятся здесь, когда начнём над ними работать.
+
+### Связаться
+
+hello@rungel.ru · +7 900 923-79-99
